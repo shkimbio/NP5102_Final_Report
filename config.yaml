@@ -1,0 +1,114 @@
+# Config schema version. Do not edit manually.
+config_version: 0
+# Project definitions (do not edit)
+Task: Unified_project2
+scorer: SH
+date: May12
+multianimalproject: false
+identity:
+
+# Project path (change when moving around)
+project_path: D:\pipeline\Unified_project2
+pose_config_path:
+
+# Default DeepLabCut engine to use for shuffle creation (either pytorch or tensorflow)
+engine: pytorch
+
+# Annotation data set configuration (and individual video cropping parameters)
+video_sets:
+  D:\Data\dataset_26.05.11_KH\Unified_project2\videos\10100_topcamera_2026-05-06T10_34_54.avi:
+    crop: 0, 720, 0, 540
+  D:\Data\dataset_26.05.11_KH\Unified_project2\videos\10101_topcamera_2026-05-02T15_58_08.avi:
+    crop: 0, 720, 0, 540
+  D:\Data\dataset_26.05.11_KH\Unified_project2\videos\10102_topcamera_2026-05-02T16_51_48.avi:
+    crop: 0, 720, 0, 540
+  D:\Data\dataset_26.05.11_KH\Unified_project2\videos\10106_topcamera_2026-05-03T11_36_28.avi:
+    crop: 0, 720, 0, 540
+  D:\Data\dataset_26.05.11_KH\Unified_project2\videos\10107_topcamera_2026-05-03T20_02_14.avi:
+    crop: 0, 720, 0, 540
+  D:\Data\dataset_26.05.11_KH\Unified_project2\videos\10108_topcamera_2026-05-04T13_32_57.avi:
+    crop: 0, 720, 0, 540
+  D:\Data\dataset_26.05.11_KH\Unified_project2\videos\10110_topcamera_2026-05-03T18_14_42.avi:
+    crop: 0, 720, 0, 540
+  D:\Data\dataset_26.05.11_KH\Unified_project2\videos\10111_topcamera_2026-05-03T18_40_57.avi:
+    crop: 0, 720, 0, 540
+  D:\Data\dataset_26.05.11_KH\Unified_project2\videos\10112_topcamera_2026-05-04T14_03_30.avi:
+    crop: 0, 720, 0, 540
+  D:\Data\dataset_26.05.11_KH\Unified_project2\videos\10166_topcamera_2026-05-03T14_47_49.avi:
+    crop: 0, 720, 0, 540
+  D:\Data\dataset_26.05.11_KH\Unified_project2\videos\10171_topcamera_2026-05-01T14_29_03.avi:
+    crop: 0, 720, 0, 540
+  D:\Data\KSH\abstractDATA_KSH_DLC_Learned\FIP_pdyn_FGCaMP\10102\behavior-videos\10102_topcamera_2026-05-02T16_51_48.avi:
+    crop: 0, 720, 0, 540
+  ? D:\Data\KSH\abstractDATA_KSH_DLC_Learned\FIP_wt_CamKII+FGCaMP\10110\behavior-videos\10110_topcamera_2026-05-03T18_14_42.avi
+  : crop: 0, 720, 0, 540
+bodyparts:
+- nose
+- R_ear
+- L_ear
+- neck
+- body_center
+- tail_base
+- tail_end
+individuals:
+- individual_1
+uniquebodyparts: []
+multianimalbodyparts: []
+
+# Fraction of video to start/stop when extracting frames for labeling/refinement
+start: 0.0
+stop: 1.0
+numframes2pick: 50
+
+# Plotting configuration
+skeleton:
+- - nose
+  - R_ear
+- - nose
+  - L_ear
+- - nose
+  - neck
+- - neck
+  - body_center
+- - body_center
+  - tail_base
+- - tail_base
+  - tail_end
+skeleton_color: white
+pcutoff: 0.6
+dotsize: 2
+alphavalue: 0.7
+colormap: rainbow
+
+# Training,Evaluation and Analysis configuration
+TrainingFraction:
+- 0.85
+iteration: 0
+default_net_type: resnet_50
+default_augmenter: default
+default_track_method:
+snapshotindex: -1
+detector_snapshotindex: -1
+batch_size: 4
+detector_batch_size: 1
+
+# Cropping Parameters (for analysis and outlier frame detection)
+cropping: false
+# if cropping is true for analysis, then set the values here:
+x1: 0
+x2: 640
+y1: 277
+y2: 624
+
+# Refinement configuration (parameters from annotation dataset configuration also relevant in this stage)
+corner2move2:
+- 50
+- 50
+move2corner: true
+
+# Conversion tables to fine-tune SuperAnimal weights
+SuperAnimalConversionTables:
+
+# These are very old parameters that are no longer used They are simply ignored.
+resnet:
+croppedtraining:
